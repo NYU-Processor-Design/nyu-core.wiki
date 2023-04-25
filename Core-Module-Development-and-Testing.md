@@ -1,5 +1,3 @@
-# Module Development and Testing
-
 You've decided to create a module for the processor. That's great news! Here's a rundown on the development process.
 
 ## Step 1: Pick a module
